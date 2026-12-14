@@ -1,6 +1,6 @@
 # Belkin n52te Custom ZMK Config (nice!nano v2)
 
-## Clustered Pinout Summary (Matches Final Schematic)
+## Clustered Pinout Summary
 
 ### PCB 1: 14-Key Matrix (Left Side Header)
 - ROW1 -> P0.31
