@@ -6,7 +6,7 @@ Custom wireless (BLE) and USB-C ZMK firmware configuration for a 3-PCB modded **
 
 ---
 
-## Hardware Pinout Summary (SuperMini nRF52840 — Flipped Layout)
+## Hardware Pinout Summary (SuperMini nRF52840)
 
 ### Power & LiPo Battery
 * **`B-` (Top-Left Pad):** LiPo Battery `-` (Black wire)
