@@ -26,10 +26,10 @@
                 /* Row 3 (4 keys) */
                 &kp LCTRL  &kp Z      &kp X      &kp C
 
-                /* PCB 2: D-Pad (Up, Left, Down, Right) + Extra Thumb (Pure Layer 1 Shift) */
+                /* PCB 2: D-Pad (Up, Left, Down, Right) + Extra Thumb (Layer 1 Shift) */
                 &kp UP     &kp LEFT   &kp DOWN   &kp RIGHT  &mo 1
-                /* PCB 3: Separate Button (Spacebar on Layer 0) */
-                &kp SPACE
+                /* PCB 3: Separate Space Button + NEW Extra Button (104) */
+                &kp SPACE  &kp ESC
             >;
             sensor-bindings = <&scroll_up_down>;
         };
@@ -42,8 +42,8 @@
                 &kp LALT   &kp G      &kp V      &kp B
 
                 &bt BT_PRV &bt BT_CLR &bt BT_NXT &kp ENTER  &trans
-                /* PCB 3: Separate Button while holding BTN5 -> Unlock ZMK Studio */
-                &studio_unlock
+                /* PCB 3: Space -> Studio Unlock | NEW Extra Button -> Transparent */
+                &studio_unlock &trans
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
         };
