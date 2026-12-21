@@ -27,7 +27,7 @@ Custom wireless (BLE) and USB-C ZMK firmware configuration for a 3-PCB modded **
 | **`100`** | `P1.00` | Pin 7 | `COL4` |
 | **`011`** | `P0.11` | Pin 8 | `COL5` |
 
-### PCB 2: 5-Button Thumb Cluster (Right Edge — Zero Diodes)
+### PCB 2: 5-Button Thumb Cluster 
 *Each switch connects between its signal pad below and the shared right-side **`GND`** pad.*
 
 | SuperMini Pad | ZMK GPIO | Control | Notes |
@@ -52,6 +52,5 @@ Custom wireless (BLE) and USB-C ZMK firmware configuration for a 3-PCB modded **
 ---
 
 ## Flashing & ZMK Studio Live Remapping
-1. Download the latest `firmware.zip` artifact from the **Actions** tab and extract the `.uf2` file.
-2. Connect the SuperMini nRF52840 via USB-C, double-tap **`RST` to `GND`** within 0.5 seconds to open the `NICENANO` bootloader drive, and drag-and-drop the `.uf2` file onto it.
-3. To remap keys live, keep the keypad connected via USB-C, open **[ZMK Studio](https://zmk.studio)** in Chrome or Edge, and hold **`BTN5` + `Space`** (`&studio_unlock`) to unlock editing.
+1. Connect the SuperMini nRF52840 via USB-C, double-tap **`RST` to `GND`** within 0.5 seconds to open the `NICENANO` bootloader drive, and drag-and-drop the `.uf2` file onto it.
+2. To remap keys live, keep the keypad connected via USB-C, open **[ZMK Studio](https://zmk.studio)** in Chrome or Edge, and hold **`BTN5` + `Space`** (`&studio_unlock`) to unlock editing.
