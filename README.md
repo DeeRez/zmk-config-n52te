@@ -1,6 +1,6 @@
 # Belkin n52te Custom Wireless/Wired Keypad (ZMK)
 
-> **[📖 Open the Full Interactive Hardware & ZMK Manual](https://deerez.github.io/zmk-config-n52te)**
+> **[📖 Open the Full Interactive Hardware & ZMK Manual](https://deerez.github.io/zmk-config-n52te-ble)**
 
 Custom wireless (BLE) and USB-C ZMK firmware configuration for a 3-PCB modded **Belkin n52te** powered by a **SuperMini nRF52840** (`nice_nano//zmk`) and a **3.7V 500mAh LiPo** battery, with live key remapping via [ZMK Studio](https://zmk.studio).
 
